@@ -23,7 +23,7 @@ group: courses
 
 **Textbook:** None. Lab protocols and course materials will be available in class or online
 
-**Instructors:** [Willow Coyote-Maestas](mailto:willow.coyote-maestas@ucsf.edu),[John Gross](mailto:jdgross@cgl.ucsf.edu), [Tom Goddard](mailto:goddard@sonic.net), [Dan Southworth](mailto:Dan.Southworth@ucsf.edu)
+**Instructors:**  [Tom Goddard](mailto:goddard@sonic.net), [Dan Southworth](mailto:Dan.Southworth@ucsf.edu),[Willow Coyote-Maestas](mailto:willow.coyote-maestas@ucsf.edu),[John Gross](mailto:jdgross@cgl.ucsf.edu),
 
 **TAs:**
 - [Devin Hemmans](mailto:Devin.Hemmans@ucsf.edu)
@@ -59,19 +59,13 @@ The course instructors and teaching assistants value the contributions, ideas an
 ### TEAM ASSIGNMENTS
 
 **Team name: 1**
-   - Jess Flowers
-   - Delia Gagnon
-   - Devin Hemmans
+   TBD
 
 **Team name: 2**
-   - Jocelyn Rios
-   - Beau Lonnquist
-   - Keerthi Renduchintala
+   TBD
 
 **Team name: 3**
-   - Beatrice Mihalache
-   - Malavika Vinod
-   - Taylor Womack
+  TBD
 
 <a name="Jan6"></a>
 ### Tuesday, January 5 
@@ -85,7 +79,7 @@ The course instructors and teaching assistants value the contributions, ideas an
 - [Download vncViewer](https://www.realvnc.com/en/connect/download/viewer/?lai_vid=MM0wp9QQlt4jK&lai_sr=5-9&lai_sl=l&lai_p=1)
 - [CCP4/Phenix/ADXV/EMan2 download tutorial](https://docs.google.com/document/d/1pRA-pERFvX05yrGZcZjfugxiV5YDyrFsX64yHhcyOmw/edit#)
      	
-<a name="Jan8"></a>
+<a name="Jan7"></a>
 ## Jan 7-19 Structure prediction and design with Boltz 2 and BoltzGen and ChimeraX (Tom Goddard)
 
 Will look at how to predict molecular structures (proteins, nucleic acids, ligands) using Boltz 2 and how to design proteins using BoltzGen, and how to visualize and assess confidence scores of prediction results with ChimeraX. 
@@ -113,7 +107,7 @@ June 14, 2025 bioRxiv preprint
 - [ChimeraX tutorial by Tom Goddard](https://www.rbvi.ucsf.edu/chimerax/data/macromethods-jan2025/chimerax_intro.html)
 - [More generic instructions for drug screening with AF3](https://www.rbvi.ucsf.edu/chimerax/data/af3-drugs-dec2024/af3_drugs.html)
   
-<a name="Jan13"></a>
+<a name="Jan12"></a>
 ### Tuesday January 12
 #### 9:00-10:30AM Introduction to 3 team projects (Tom Goddard)
 - See Tom's agenda here: [Details](https://www.rbvi.ucsf.edu/chimerax/data/macromethods-jan2026/day2.html)
@@ -126,7 +120,7 @@ Hannes Stark, Felix Faltings, MinGyu Choi, Yuxin Xie, Eunsu Hur, Timothy O'Donne
 - Team 3: [Designing a therapeutic protein/peptide for fibril aggregate diseases](https://www.rbvi.ucsf.edu/chimerax/data/macromethods-jan2026/macromethods.html#pe)
 
   
-<a name="Jan15"></a>
+<a name="Jan14"></a>
 ### Thursday January 14
 #### 9:00-11:30AM Group Work
 
@@ -135,7 +129,7 @@ Zhang J, Humphreys IR, Pei J, Kim J, Choi C, Yuan R, Durham J, Liu S, Choi HJ, B
 - 9:15-1130AM In class work on team projects
 - See details on team projects here: [Team projects](https://www.rbvi.ucsf.edu/chimerax/data/macromethods-jan2026/macromethods.html#projects)
 
-<a name="Jan20"></a>
+<a name="Jan19"></a>
 ### Tuesday January 19,
 #### 9:00-10:30AM Group Presentations, 15 minutes + 10 min Q&A, 75 minutes total
 
@@ -228,8 +222,8 @@ Teams will be supported by co-instructors
 - [Ligand binding and drug design-Dorothee Kern](https://www.youtube.com/watch?v=7MuBsYNrypg&t=659s)
 - [NMR Theory Course , James Keeler](https://www.youtube.com/watch?v=nM7jQFhrvR0&index=1&list=PLE20foNk9J6L1dh9X27RaPiaul8_7wrAY)
 
-<a name="Feb16"></a>
-## Feb 16-Feb 18 Deep Mutational Scanning (Willow Coyote-Maestas)
+<a name="Feb11"></a>
+## Feb 11-Feb 18 Deep Mutational Scanning (Willow Coyote-Maestas)
 ### Tuesday, February 16
 #### Why do a mutational scan?
 - 9:00-9:20AM The library- how it's made and what sorts of variants are studied.
@@ -249,7 +243,7 @@ Teams will be supported by co-instructors
 -  [Evolution](https://www.science.org/doi/10.1126/science.abn6895)
 -  [Pharmacology](https://www.nature.com/articles/s41586-024-08533-3)
 
-<a name="Feb24"></a>
+<a name="Feb23"></a>
 ## Feb 23-March 16  Protein NMR , Nanobodies for SARS-CoV-2 Spike- John Gross, Dominic Grisingher and Catherine Kuhn
 ### JOURNAL CLUB ASSIGNMENTS
 - Team 3: 3/3 Schoof (2020) [An ultrapotent synthetic nanobody neutralizes SARS-CoV-2](https://pubs.acs.org/doi/10.1021/ja000350l)
