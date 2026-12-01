@@ -23,7 +23,7 @@ group: courses
 
 **Textbook:** None. Lab protocols and course materials will be available in class or online
 
-**Instructors:**  [Tom Goddard](mailto:goddard@sonic.net), [Dan Southworth](mailto:Dan.Southworth@ucsf.edu),[Willow Coyote-Maestas](mailto:willow.coyote-maestas@ucsf.edu),[John Gross](mailto:jdgross@cgl.ucsf.edu),
+**Instructors:**  [Tom Goddard](mailto:goddard@sonic.net), [Dan Southworth](mailto:Dan.Southworth@ucsf.edu) ,[Willow Coyote-Maestas](mailto:willow.coyote-maestas@ucsf.edu) ,[John Gross](mailto:jdgross@cgl.ucsf.edu)
 
 **TAs:**
 - [Devin Hemmans](mailto:Devin.Hemmans@ucsf.edu)
@@ -80,25 +80,25 @@ The course instructors and teaching assistants value the contributions, ideas an
 - [CCP4/Phenix/ADXV/EMan2 download tutorial](https://docs.google.com/document/d/1pRA-pERFvX05yrGZcZjfugxiV5YDyrFsX64yHhcyOmw/edit#)
      	
 <a name="Jan7"></a>
-## Jan 7-19 Structure prediction and design with Boltz 2 and BoltzGen and ChimeraX (Tom Goddard)
+## Jan 7-19 Atomic Structure Predictions with OpenFold 3 (Tom Goddard)
 
-Will look at how to predict molecular structures (proteins, nucleic acids, ligands) using Boltz 2 and how to design proteins using BoltzGen, and how to visualize and assess confidence scores of prediction results with ChimeraX. 
+Will look at how to predict structures of proteins, nucleic acids and ligands and assess their accuracy.
 
-Most of the time will be spent working on team projects. There will be 3 teams of 3 students each. Here are 3 project ideas:
+Most of the time will be spent working on team projects.
 
-- Group 1: [ABC transporter drug interaction predictions](https://www.rbvi.ucsf.edu/chimerax/data/macromethods-jan2026/macromethods.html#abc)
-- Group 2: [Transcription factor protein-nucleic acid interactions](https://www.rbvi.ucsf.edu/chimerax/data/macromethods-jan2026/macromethods.html#tf)
-- Group 3: [Designing a therapeutic protein/peptide for fibril aggregate diseases](https://www.rbvi.ucsf.edu/chimerax/data/macromethods-jan2026/macromethods.html#pe)
+**Team 1:** __Pooled ligand predictions__. If your predict the enterovirus protease target with several ligands (e.g. 3) and a wild-type peptide that this protease cleaves, will the ligand occupying the binding site in the prediction be the highest affinity ligand? [OpenBind enterovirus data](https://zenodo.org/records/22142262).
+**Team 2:** __Predicting bound waters__. Does predicting waters improve ligand predictions? Try the new [OpenFold 3 water prediction method](https://omsf.substack.com/p/bringing-water-into-biomolecular) on the OpenBind enterovirus protease target with some of the ligands. See if predictions with waters give more accurate ligand poses than the same predictions with OpenFold 3 that was not trained for waters.
+**Team 3**: __Fine-tune OpenFold 3__. Try to run a fine-tuning of OpenFold 3 weights using some training data from the OpenBind enterovirus project with hydrogens added to the ligands. The hope is that hydrogens will help prediction method better understand ligand interactions, some [motivation here](https://www.rbvi.ucsf.edu/chimerax/data/ligchem-feb2026/badchem.html). Fine-tuning is a challenging process and the goal is to try to get through the needed steps, not to run lots of new training data. There is some [fine-tuning documentation](https://portal.openfold.io/fine-tuning) and even some [specific details](https://openfold.io/blog-finetuning-openfold3.html) about how to fine-tune with OpenBind data. A small modification of OpenFold 3 code will be needed to get it to keep the ligand hydrogens.
 
-See Tom's website link [here](https://www.rbvi.ucsf.edu/chimerax/data/macromethods-jan2026/macromethods.html).
+See Tom's website link [here](https://www.rbvi.ucsf.edu/chimerax/data/macromethods-jan2027/predictions.html).
 
 ### Thursday January 7 
-#### 9:00-11:30AM Making and evaluating Boltz predictions in ChimeraX on laptop computer, learning how to look at confidence scores, possibly learning how to use Boltz server for larger predictions
+#### 9:00-11:30AM Predicting and analyzing structures with OpenFold 3 and ChimeraX
 
-- 9:00-9:15, Journal Club: Group 1, [Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction](https://www.biorxiv.org/content/10.1101/2025.06.14.659707v1)
-Saro Passaro, Gabriele Corso, Jeremy Wohlwend, Mateo Reveiz, Stephan Thaler, Vignesh Ram Somnath, Noah Getz, Tally Portnoi, Julien Roy, Hannes Stark, David Kwabi-Addo, Dominique Beaini, Tommi Jaakkola, Regina Barzilay
-June 14, 2025 bioRxiv preprint
-- 9:15-11:30 Making and evaluating Boltz predictions in ChimeraX on laptop computer, learning how to look at confidence scores, possibly learning how to use Boltz server for larger predictions. Please have ChimeraX daily build installed (Jan 2026) on your laptops. See in depth on Tom's website here: [Details](https://www.rbvi.ucsf.edu/chimerax/data/macromethods-jan2026/day1.html)
+- 9:00-9:15, Journal Club: Group 1, [The Illustrated AlphaFold](https://elanapearl.github.io/blog/2024/the-illustrated-alphafold/)
+Elana Simon and Jake Silberg, Stanford University. Published July 10, 2024.
+
+- 9:15-11:30 Predicting and analyzing structures with OpenFold 3 and ChimeraX. Please have ChimeraX daily build installed (Jan 2026) on your laptops. 
 
 - Some past tutorials:
 - [Winter 2025 class: Exploring atomic models, NMR and cryoEM data, and Foldseek results with Chimera](https://www.rbvi.ucsf.edu/chimerax/data/macromethods-jan2025/chimerax_intro.html)
@@ -110,10 +110,10 @@ June 14, 2025 bioRxiv preprint
 <a name="Jan12"></a>
 ### Tuesday January 12
 #### 9:00-10:30AM Introduction to 3 team projects (Tom Goddard)
-- See Tom's agenda here: [Details](https://www.rbvi.ucsf.edu/chimerax/data/macromethods-jan2026/day2.html)
   
-- 9:00-9:15AM, Journal Club: Group 3, [BoltzGen: Toward Universal Binder Design](https://www.biorxiv.org/content/10.1101/2025.11.20.689494v1)
-Hannes Stark, Felix Faltings, MinGyu Choi, Yuxin Xie, Eunsu Hur, Timothy O'Donnell, Anton Bushuiev, Talip Uçar, Saro Passaro, Weian Mao, Mateo Reveiz, Roman Bushuiev, Tomas Pluskal, Josef Sivic, Karsten Kreis, Arash Vahdat, Shamayeeta Ray, Jonathan T. Goldstein, Andrew Savinov, Jacob A. Hambalek, Anshika Gupta, Diego A. Taquiri-Diaz, Yaotian Zhang, A. Katherine Hatstat, Angelika Arada, Nam Hyeong Kim, Ethel Tackie-Yarboi, Dylan Boselli, Lee Schnaider, Chang C. Liu, Gene-Wei Li, Denes Hnisz, David M. Sabatini, William F. DeGrado, Jeremy Wohlwend, Gabriele Corso, Regina Barzilay, Tommi Jaakkola. Nov 24, 2025 bioRxiv preprint
+- 9:00-9:15AM, Journal Club: Group 2, [Predicting the protein interaction landscape of a mycobacterial pathogen.]([https://www.biorxiv.org/content/10.1101/2025.11.20.689494v1](https://www.biorxiv.org/content/10.64898/2026.07.15.738315v1.full))
+Horia Todor,  Lili M. Kim,  Evan Billings,  Anna E. Grzegorzewicz, Hannah N. Burkhart,  Michael A. DeJesus,  Allen Na,  Samuel Nitz,  Scarlet S. Shell,  Elizabeth A. Campbell,  Mary Jackson,  Filippo Mancia,  Jeremy M. Rock, Carol A. Gross,  James Chen. July 16, 2026. bioRxiv preprint
+
 - 9:15-10:30, Introduction to 3 team projects
 - Team 1: [ABC transporter drug interaction predictions](https://www.rbvi.ucsf.edu/chimerax/data/macromethods-jan2026/macromethods.html#abc)
 - Team 2: [Transcription factor protein-nucleic acid interactions](https://www.rbvi.ucsf.edu/chimerax/data/macromethods-jan2026/macromethods.html#tf)
@@ -140,8 +140,10 @@ Zhang J, Humphreys IR, Pei J, Kim J, Choi C, Yuan R, Durham J, Liu S, Choi HJ, B
 
   
 <a name="Jan21"></a>
-## Jan 21- Feb 11 Electron Microscopy (Dan Southworth), Co-instructors Max Tucker(maxwell.tucker@ucsf.edu), Alex Long (alex.long@ucsf.edu), Greg Merz (greg.merz@ucsf.edu), and Eric Tse (eric.tse@ucsf.edu)
-Learning objective: Cryo-EM sample preparation, data collection and reconstruction analysis of the p97 AAA+ complex and its adapter proteins.
+## Jan 21- Feb 11 Electron Microscopy (Dan Southworth) 
+**Co-Instructors:** [Max Tucker](mailto:maxwell.tucker@ucsf.edu), [Alex Long](mailto:alex.long@ucsf.edu), [Greg Merz](mailto:greg.merz@ucsf.edu), and [Eric Tse](mailto:eric.tse@ucsf.edu)
+
+**Learning objective:** Cryo-EM sample preparation, data collection and reconstruction analysis of the p97 AAA+ complex and its adapter proteins.
 
 Teams will be supported by co-instructors
 - Team 1: Greg Merz
@@ -156,7 +158,7 @@ Teams will be supported by co-instructors
 
 - 9:45-11:30AM, Practical: Sample Vitrification & Clipping (Location: Team 1 - Sandler Neurosciences, 3rd Floor; Teams 2 and 3 - GH 1st Floor Cryo-EM lab)
 
-- Homework: [Grant Jensen Lectures on Sample Preparation Part 1 and Part4](https://www.youtube.com/playlist?list=PLhiuGaXlZZenm7lu5qv_A59zEWkRKkBn5)
+- Homework: [Grant Jensen Lectures on Sample Preparation Part 1 and Part 4](https://www.youtube.com/playlist?list=PLhiuGaXlZZenm7lu5qv_A59zEWkRKkBn5)
 
 <a name="Jan26"></a>
 ### Tuesday, Jan 26
