@@ -140,27 +140,27 @@ Zhang J, Humphreys IR, Pei J, Kim J, Choi C, Yuan R, Durham J, Liu S, Choi HJ, B
 
   
 <a name="Jan21"></a>
-## Jan 21- Feb 11 Electron Microscopy (Dan Southworth), Practicals Max Tucker, Alex Long, Greg Merz, and Eric Tse
-Cryo-EM sample preparation, data collection and reconstruction analysis of the p97 AAA+ complex and its adapter proteins.
+## Jan 21- Feb 11 Electron Microscopy (Dan Southworth), Co-instructors Max Tucker(maxwell.tucker@ucsf.edu), Alex Long (alex.long@ucsf.edu), Greg Merz (greg.merz@ucsf.edu), and Eric Tse (eric.tse@ucsf.edu)
+Learning objective: Cryo-EM sample preparation, data collection and reconstruction analysis of the p97 AAA+ complex and its adapter proteins.
 
 Teams will be supported by co-instructors
-- Team 1: Alex Long
-- Team 2: Max Tucker
-- Team 3: Greg Merz
+- Team 1: Greg Merz
+- Team 2: Alex Long
+- Team 3: Max Tucker
 
 ### Thursday, January 21
 #### Cryo-EM Sample Preparation (note special classrooms)
 
-- 9:00-9:40AM, Lecture: Introduction to Cryo-EM and Introduction Vitrification
+- 9:00-9:40AM, Lecture: Introduction to Cryo-EM and  Vitrification
   (Location: GH 227, teaching lab)
 
-- 9:45-11:30AM, Practical: Sample Vitrification & Clipping (Location: Team 1 - Weill Cryo-EM Lab; Team 2 - GH 1st Floor Cryo-EM lab; Team 3 - Sandler 3rd Floor Lab)
+- 9:45-11:30AM, Practical: Sample Vitrification & Clipping (Location: Team 1 - Sandler Neurosciences, 3rd Floor; Teams 2 and 3 - GH 1st Floor Cryo-EM lab)
 
 - Homework: [Grant Jensen Lectures on Sample Preparation Part 1 and Part4](https://www.youtube.com/playlist?list=PLhiuGaXlZZenm7lu5qv_A59zEWkRKkBn5)
 
 <a name="Jan26"></a>
 ### Tuesday, Jan 26
-#### Cryo-EM Data Collection (No lecture)
+#### Cryo-EM Data Collection in lab (No lecture)
 
 - 9:00-10:30AM, Practical: Cryo-EM Grid screening (Location: Team 1 & Team 2 - Weill Krios Room, Team 3 - Sander 1st Floor)
 
@@ -168,21 +168,21 @@ Teams will be supported by co-instructors
 
 <a name="Jan28"></a>
 ### Thursday, January 28
-#### Particle picking/2D Classification
+#### CTF Correction & 2D-3D Image Analysis 
 
-- 9:00-9:25AM, Lecture: Image Formation, 2D Analysis, Review Data Collection, CryoSparc Tutorial (Location: GH 227, teaching lab)
+- 9:00-9:25AM, Lecture: CTF Correction, Image Formation, 2D Analysis, Review Data Collection, CryoSparc Tutorial (Location: GH 227, teaching lab)
 
-- 9:30-11:30AM, Practical: Micrograph Curation, CTF, Particle Picking
+- 9:30-11:30AM, Practical: 2D Classification Analysis; Set up 3D Classification
 
-- Homework: 2D Data Processing; [Grant Jensen Lectures Part 6](https://www.youtube.com/playlist?list=PLhiuGaXlZZenm7lu5qv_A59zEWkRKkBn5)
+- Homework: 3D Data Processing; [Grant Jensen Lectures Part 6](https://www.youtube.com/playlist?list=PLhiuGaXlZZenm7lu5qv_A59zEWkRKkBn5)
 
 <a name="Feb2"></a>
 ### Tuesday, February 2
 #### Analyses of 3D classes and refinement
 
-- 9:00-9:25AM, Lecture: 3D Reconstruction Basics (Location: GH 227, teaching lab)
+- 9:00-9:20AM, Lecture: 3D Reconstruction Basics (Location: GH 227, teaching lab)
 
-- 9:30-10:30AM, Practical: 2D Classification Analysis; Set up 3D Classification
+- 9:25-10:30AM, Practical: 2D Classification Analysis; Set up 3D Classification
 
 - Homework: Initial Model, 3D Classification 
 
@@ -191,7 +191,7 @@ Teams will be supported by co-instructors
 ### Thursday, February 4
 #### Fitting and 3D refinement
 
-- 9:00-9:25AM, Lecture: p97 Structure (GH 227, teaching lab) 
+- 9:00-9:25AM, Lecture: p97 background and structure (GH 227, teaching lab) 
 
 - 9:30-11:30AM, Practical: Combine 3D Classes and Start Refinement
   
@@ -199,10 +199,12 @@ Teams will be supported by co-instructors
 
 <a name="Feb9"></a>
 ### Tuesday, February 9
-#### Model Building
+#### Advanced structural analysis
 
-- 9:00-9:25AM, Lecture: Isolde; symmetry expansion, focus classification
+- 9:00-9:25AM, Lecture: Isolde; symmetry expansion, 3DVA, focus classification
+  
 - 9:30-10:30AM Practical: Modeling p97, Look for extra desnity
+  
 - Homework: Finalize Map/Model, Identify Adapter
 
 <a name="Feb11"></a>
@@ -214,13 +216,6 @@ Teams will be supported by co-instructors
 - 9:30-10:00  Team 2
 - 10:00-10:30 Team 3
 
-## Supplemental material and tutorial videos
-
-- [Getting started in CryoEM - Grant Jensen lectures](https://www.youtube.com/playlist?list=PL8_xPU5epJdctoHdQjpfHmd_z9WvGxK8-)
-- [LMB EM Course](https://www2.mrc-lmb.cam.ac.uk/research/scientific-training/electron-microscopy/)
-- [Protein Dynamics by NMR- Dorothee Kern](https://www.youtube.com/watch?v=fzM5V0bbybM)
-- [Ligand binding and drug design-Dorothee Kern](https://www.youtube.com/watch?v=7MuBsYNrypg&t=659s)
-- [NMR Theory Course , James Keeler](https://www.youtube.com/watch?v=nM7jQFhrvR0&index=1&list=PLE20foNk9J6L1dh9X27RaPiaul8_7wrAY)
 
 <a name="Feb11"></a>
 ## Feb 11-Feb 18 Deep Mutational Scanning (Willow Coyote-Maestas)
@@ -323,3 +318,11 @@ Teams will be supported by co-instructors
 - [Tools for validating NMR structures](http://cdn.fraserlab.com/courses/methods/2014_vuister.pdf)
 - [Q-scores](http://cdn.fraserlab.com/courses/methods/2004_clore.pdf)
 - [Integrative modeling](http://cdn.fraserlab.com/courses/methods/2019_rout.pdf)
+
+## Supplemental material and tutorial videos
+
+- [Getting started in CryoEM - Grant Jensen lectures](https://www.youtube.com/playlist?list=PL8_xPU5epJdctoHdQjpfHmd_z9WvGxK8-)
+- [LMB EM Course](https://www2.mrc-lmb.cam.ac.uk/research/scientific-training/electron-microscopy/)
+- [Protein Dynamics by NMR- Dorothee Kern](https://www.youtube.com/watch?v=fzM5V0bbybM)
+- [Ligand binding and drug design-Dorothee Kern](https://www.youtube.com/watch?v=7MuBsYNrypg&t=659s)
+- [NMR Theory Course , James Keeler](https://www.youtube.com/watch?v=nM7jQFhrvR0&index=1&list=PLE20foNk9J6L1dh9X27RaPiaul8_7wrAY)
