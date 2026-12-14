@@ -118,7 +118,7 @@ Horia Todor,  Lili M. Kim,  Evan Billings,  Anna E. Grzegorzewicz, Hannah N. Bur
 Zhang J, Humphreys IR, Pei J, Kim J, Choi C, Yuan R, Durham J, Liu S, Choi HJ, Baek M, Baker D, Cong Q. Predicting protein-protein interactions in the human proteome. Science. 2025 Oct
 - 9:15-11:30AM In class work on team projects
   
-See details on team projects here: [Team projects]((https://www.rbvi.ucsf.edu/chimerax/data/macromethods-jan2027/predictions.html))
+See details on team projects here: [Team projects](https://www.rbvi.ucsf.edu/chimerax/data/macromethods-jan2027/predictions.html)
 
 <a name="Jan19"></a>
 ### Tuesday January 19,
