@@ -45,6 +45,8 @@ This is a team-based class where students work in small groups to develop their 
 
 The course instructors and teaching assistants value the contributions, ideas and perspectives of all students. It is our intent that students from different backgrounds be well-served by this course, that students' learning needs be addressed both in and out of class, and that the diversity that the students bring to this class be viewed as a resource, strength and benefit. Although the instructors are committed to continuous improvement of our practices and our learning environment, we value input from students and your suggestions are encouraged and appreciated. Please let the course director or program leadership know ways to improve the effectiveness of the course for you personally, or for other students or student groups. 
 
+**Attendance Policy:**
+Course grading is based upon active participation. The methods curriculum is built to enable students to interact with state of the art equipment that many researchers within and outside of UCSF often are unable to gain access to. Therefore, more than 3 absences will result in a letter B.
 ### 2026 schedule
 
 <iframe title="Class Calendar" src="https://calendar.google.com/calendar/embed?src=0d44412d8f7979e56b443a878f7d9282f177e38062f5b332f1fad0feff111b1c%40group.calendar.google.com&ctz=America%2FLos_Angeles" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
@@ -52,13 +54,22 @@ The course instructors and teaching assistants value the contributions, ideas an
 ### TEAM ASSIGNMENTS
 
 **Team 1 Members:**
-   TBD
+   Athalee
+   Adam 
+   Jordan Norman
 
 **Team 2 Members:**
-   TBD
+   Raphie Mostov
+   Danielle 
+   Tristan
+   Owen
 
 **Team 3 Members:**
-  TBD
+  Gean Hu
+  Evan Roybal
+  Claire 
+  Josephine
+  
 
 <a name="Jan6"></a>
 ### Tuesday, January 5 
@@ -229,9 +240,9 @@ Read before class:
 <a name="Feb23"></a>
 ## Feb 23-March 16  Protein NMR , Nanobodies for SARS-CoV-2 Spike- John Gross, Dominic Grisingher and Catherine Kuhn
 ### JOURNAL CLUB ASSIGNMENTS
-- Team 3: 3/3 Schoof (2020) [An ultrapotent synthetic nanobody neutralizes SARS-CoV-2](https://pubs.acs.org/doi/10.1021/ja000350l)
-- Team 1: 3/5 Hudjuk (2000) [NMR-Based Screening of Proteins Containing 13C-labeled Methyl Groups](https://www.nature.com/articles/nsb1296-995.pdf)
-- Team 2: 3/10 Farmer (1996) [Localizing the NADP+ binding site on the MurB enzyme by NMR](https://www.nature.com/articles/nsb1296-995.pdf)
+- Team 3: 3/4 Schoof (2020) [An ultrapotent synthetic nanobody neutralizes SARS-CoV-2](https://pubs.acs.org/doi/10.1021/ja000350l)
+- Team 1: 3/4 Hudjuk (2000) [NMR-Based Screening of Proteins Containing 13C-labeled Methyl Groups](https://www.nature.com/articles/nsb1296-995.pdf)
+- Team 2: 3/9 Farmer (1996) [Localizing the NADP+ binding site on the MurB enzyme by NMR](https://www.nature.com/articles/nsb1296-995.pdf)
 
 ### Tuesday, Feb 23th, The Fourier Transform and NMR Data processing
 [Before class, review Multidimensional NMR](https://ucsf.box.com/s/dcm7msktauh0yyinvc0ocrdfw1i3i9vh)
@@ -248,7 +259,7 @@ Read before class:
 ### Thursday, Feb 25th, Hands-on Data collection (Dominic Grisingher and Catherine Kuhn)
 #### 9:00-noon Acquiring and processing 15N HSQC Data
 - 9:00-10:00AM Team 1, NMR Lab, Teams 2 and 3 begin processing 15N HSQCs 
-- 10:00-11:00AM Team 2, NMR Lab, Teams 1 and 3 begin processing 15N HSQCs 
+- 10:00-11:00AM Team 2, NMR Lab, Teams 1 and 3 begin processing 15N HSQCs
 - 11:00-noon 	Team 3, NMR Lab, Teams 1 and 2 begin processing 15N HSQCs
 
 - [Acquiring_2D_15N-HSQC_in_TopSpin](https://ucsf.box.com/s/tc0dg14opvz3bfdht92r6pn56h3i7fg4)
