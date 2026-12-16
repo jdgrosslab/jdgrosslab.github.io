@@ -54,21 +54,21 @@ Course grading is based upon active participation. The methods curriculum is bui
 ### TEAM ASSIGNMENTS
 
 **Team 1 Members:**
-   Athalee
-   Adam 
-   Jordan Norman
+   - Athalee Aguilar
+   - Adam Murray
+   - Jordan Norman
 
 **Team 2 Members:**
-   Raphie Mostov
-   Danielle 
-   Tristan
-   Owen
+   - Rafael Mostov
+   - Danielle Vahdat
+   - Tristan McDonnell
+   - Owen McDonough
 
 **Team 3 Members:**
-  Gean Hu
-  Evan Roybal
-  Claire 
-  Josephine
+  - Gean Hu
+  - Evan Roybal
+  - Claire Schleicher
+  - Josephine Tamsil 
   
 
 <a name="Jan6"></a>
